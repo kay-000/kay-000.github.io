@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kayla McFarlane, Robotics at Carnegie Mellon University</title>
+<meta name="description" content="Kayla McFarlane is an MS Robotics student and Rales Fellow at Carnegie Mellon University. She works in the AirLab on safe autonomous navigation in uncertain, dynamic environments." />
+<link rel="canonical" href="https://kay-000.github.io/simple/" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Kayla McFarlane, Robotics at Carnegie Mellon University" />
+<meta property="og:description" content="MS Robotics student and Rales Fellow at Carnegie Mellon University, working in the AirLab on safe autonomous navigation." />
+<meta property="og:url" content="https://kay-000.github.io/simple/" />
+<meta property="og:image" content="https://kay-000.github.io/pfp.jpeg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Open Sans', system-ui, sans-serif; color: #18181B; background: #FAFAF9; line-height: 1.6; }
+  a { color: #A8285A; text-decoration: none; }
+  a:hover { color: #7E1A42; text-decoration: underline; }
+  a:focus-visible, video:focus-visible { outline: 2px solid #A8285A; outline-offset: 3px; border-radius: 4px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid #E4E4E7; background: #fff; }
+  nav { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 16px 0; }
+  .brand { font-weight: 700; font-size: 17px; color: #18181B; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; font-size: 15px; }
+  .links a { color: #3F3F46; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 600; font-size: 15px; }
+  .btn-dark { background: #18181B; color: #fff; }
+  .btn-dark:hover { background: #3F3F46; color: #fff; text-decoration: none; }
+  .btn-line { border: 1px solid #D4D4D8; color: #18181B; font-weight: 500; }
+  .btn-line:hover { border-color: #18181B; color: #18181B; text-decoration: none; }
+  .links .btn-line { color: #18181B; padding: 8px 14px; }
+  .hero { display: flex; flex-wrap: wrap-reverse; gap: 40px; align-items: center; padding: 72px 0 56px; }
+  .hero-text { flex: 999 1 480px; min-width: 0; }
+  .eyebrow { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #A8285A; }
+  h1 { margin: 0 0 18px; font-size: clamp(34px, 5vw, 48px); line-height: 1.15; letter-spacing: -0.01em; }
+  .lead { margin: 0 0 26px; font-size: 18px; color: #3F3F46; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .headshot { flex: 1 1 220px; max-width: 260px; aspect-ratio: 1; object-fit: cover; border-radius: 16px; }
+  section { padding: 44px 0; border-top: 1px solid #E4E4E7; }
+  h2 { margin: 0 0 24px; font-size: 26px; }
+  h3 { margin: 0; font-size: 18px; line-height: 1.35; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #E4E4E7; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+  .meta { margin: 0; font-size: 13px; color: #71717A; }
+  .card p.body { margin: 0; font-size: 15px; color: #52525B; }
+  .stack { margin: 2px 0 0; font-size: 13px; font-weight: 600; color: #A8285A; }
+  .feature { flex-direction: row; flex-wrap: wrap; gap: 26px; margin-bottom: 18px; align-items: flex-start; }
+  .feature video { flex: 1 1 320px; max-width: 460px; width: 100%; border-radius: 8px; background: #E4E4E7; }
+  .feature .text { flex: 999 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+  .feature h3 { font-size: 21px; }
+  .links-inline { display: flex; flex-wrap: wrap; gap: 16px; font-weight: 600; font-size: 15px; }
+  .two { display: flex; flex-wrap: wrap; gap: 40px; }
+  .two > div { flex: 1 1 380px; min-width: 0; }
+  ul.plain { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px; }
+  ul.plain li { display: flex; gap: 14px; }
+  .yr { flex: 0 0 42px; font-size: 13px; color: #71717A; padding-top: 2px; }
+  footer { border-top: 1px solid #E4E4E7; background: #fff; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding-top: 22px; padding-bottom: 22px; font-size: 14px; color: #52525B; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/simple/">Kayla McFarlane</a>
+      <div class="links">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#consulting">Consulting</a>
+        <a href="/Kayla_McFarlane_CV.pdf">CV</a>
+        <a class="btn btn-line" href="/">Open KaylaOS view</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">MS Robotics, Carnegie Mellon University</p>
+      <h1>Safe autonomous navigation in uncertain, dynamic environments.</h1>
+      <p class="lead">I'm a Rales Fellow and graduate researcher in the AirLab, where I develop an evaluation framework for adaptive safety behavior in autonomous navigation systems. B.S. in Electrical and Computer Engineering, Carnegie Mellon University.</p>
+      <div class="row">
+        <a class="btn btn-dark" href="mailto:kmcfarla@andrew.cmu.edu">Email me</a>
+        <a class="btn btn-line" href="https://github.com/kay-000">GitHub</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/kayla-mcfarlane28/">LinkedIn</a>
+        <a class="btn btn-line" href="https://theairlab.org/team/kayla_mcfarlane/">AirLab profile</a>
+      </div>
+    </div>
+    <img class="headshot" src="/pfp.jpeg" alt="Kayla McFarlane" width="260" height="260">
+  </div>
+
+  <section id="research" aria-labelledby="research-h">
+    <h2 id="research-h">Research</h2>
+    <div class="grid">
+      <article class="card">
+        <p class="meta">AirLab, 2025 to present</p>
+        <h3>The SAFE Project</h3>
+        <p class="body">An evaluation framework for adaptive safety behavior in autonomous navigation.</p>
+        <p class="stack">Python, ROS</p>
+      </article>
+      <article class="card">
+        <p class="meta">AirLab Wildfire Project</p>
+        <h3>FIReVision</h3>
+        <p class="body">A photorealistic thermal infrared wildfire simulator for training and testing drones that watch fires.</p>
+        <p class="stack">Python, Unreal Engine 5, AirSim, FluidNinja</p>
+      </article>
+      <article class="card">
+        <p class="meta">AirLab Wildfire Project, 2023</p>
+        <h3>Informative Path Planning (IPP)</h3>
+        <p class="body">Wireframes for an interface to plan and monitor drone missions over a wildfire.</p>
+        <p class="stack">Interface design</p>
+      </article>
+      <article class="card">
+        <p class="meta">Human-robot interaction</p>
+        <h3>Accent, phrasing, and distance in robot speech recognition</h3>
+        <p class="body">How accent variability, phrase difficulty, and speaker distance affect speech recognition on a robot.</p>
+        <p class="stack">Python</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+    <article class="card feature">
+      <video controls preload="none" playsinline poster="/projects/quadruped-sensing/demo-poster.jpg" aria-label="Demo video of the quadruped controller">
+        <source src="/projects/quadruped-sensing/demo.mp4" type="video/mp4">
+      </video>
+      <div class="text">
+        <p class="meta">Dec 2026, Sensors and Sensing</p>
+        <h3>Controlling a simulated quadruped with hand shadows, humming, and finger snaps</h3>
+        <p class="body">An ESP32 reads three push buttons and a photoresistor, and a USB microphone records the user's voice. Hand shadow depth sets walking speed, humming pitch steers, and a finger snap triggers an emergency stop for a Unitree Go2 in MuJoCo.</p>
+        <p class="meta">The video is a simulation playback: recorded humming and snap audio runs through the same sensing code, while the buttons and speed are scripted.</p>
+        <p class="stack">Python, MuJoCo, ESP32, Arduino</p>
+        <div class="links-inline">
+          <a href="/projects/quadruped-sensing/Paper.pdf">Paper</a>
+          <a href="https://github.com/kay-000/quadruped-sensing-controller">Code</a>
+        </div>
+      </div>
+    </article>
+    <div class="grid">
+      <article class="card">
+        <p class="meta">Wireless Innovation Hackathon for Accessibility, 2025</p>
+        <h3>Nightingale</h3>
+        <p class="body">A Raspberry Pi voice cleaner and transcriber for capturing speech accurately in noisy rooms.</p>
+      </article>
+      <article class="card">
+        <p class="meta">4th place, Hack-A-Startup at CMU, 2025</p>
+        <h3>INFERNOT</h3>
+        <p class="body">A climate resilience venture applying AI and robotics to protect homes from wildfires.</p>
+      </article>
+      <article class="card">
+        <p class="meta">SheInnovates Hackathon, 2024</p>
+        <h3>Project Vivian</h3>
+        <p class="body">A voice assistant for Caribbean English-based languages, which most speech-to-text systems fail on.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-label="Honors and recent news">
+    <div class="two">
+      <div>
+        <h2>Honors</h2>
+        <ul class="plain">
+          <li>2nd Place, IEEE RAS Standards Video Prize, IROS 2026</li>
+          <li>ROSCon Global 2026 Scholarship</li>
+          <li>Rales Fellowship, Carnegie Mellon University</li>
+          <li>1st Place, MSK Intern Hackathon</li>
+          <li>Frank J. Marshall Undergraduate Scholarship</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Recent</h2>
+        <ul class="plain">
+          <li><span class="yr">2026</span><span>2nd Place, IEEE RAS Standards Video Prize at IROS</span></li>
+          <li><span class="yr">2026</span><span>ROSCon Global scholarship recipient</span></li>
+          <li><span class="yr">2026</span><span>RimA Summer School: walking robots in domestic environments</span></li>
+          <li><span class="yr">2026</span><span>Poster at the Midwest Robotics Workshop</span></li>
+          <li><span class="yr">2025</span><span>Workshop paper at IROS 2025</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="consulting" aria-labelledby="consulting-h">
+    <h2 id="consulting-h">Consulting</h2>
+    <p class="lead" style="margin-bottom: 20px">I'm open to consulting work. Email me to discuss further.</p>
+    <a class="btn btn-dark" href="mailto:kmcfarla@andrew.cmu.edu">Email me</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Kayla McFarlane, Pittsburgh, PA</span>
+    <a href="/">Prefer the fun version? Open KaylaOS</a>
+  </div>
+</footer>
+</body>
+</html>
