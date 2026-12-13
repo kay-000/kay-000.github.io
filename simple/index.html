@@ -51,6 +51,16 @@
   .meta { margin: 0; font-size: 13px; color: #71717A; }
   .card p.body { margin: 0; font-size: 15px; color: #52525B; }
   .stack { margin: 2px 0 0; font-size: 13px; font-weight: 600; color: #A8285A; }
+  .stack-list { display: flex; flex-direction: column; gap: 18px; }
+  .proj.has-media { flex-direction: row; flex-wrap: wrap; gap: 26px; align-items: flex-start; }
+  .proj .hero-media { flex: 1 1 320px; max-width: 440px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: #E4E4E7; }
+  .proj video.hero-media { object-fit: contain; background: #18181B; }
+  .proj.has-media .text { flex: 999 1 320px; }
+  .proj .text { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+  .proj .text h3 { font-size: 20px; }
+  .gallery { flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .gallery img, .gallery video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: #E4E4E7; }
+  .gallery video { object-fit: contain; background: #18181B; }
   .feature { flex-direction: row; flex-wrap: wrap; gap: 26px; margin-bottom: 18px; align-items: flex-start; }
   .feature video { flex: 1 1 320px; max-width: 460px; width: 100%; border-radius: 8px; background: #E4E4E7; }
   .feature .text { flex: 999 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
@@ -74,6 +84,8 @@
       <div class="links">
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#hackathons">Hackathons</a>
+        <a href="#industry">Industry</a>
         <a href="#consulting">Consulting</a>
         <a href="/Kayla_McFarlane_CV.pdf">CV</a>
         <a class="btn btn-line" href="/">Open KaylaOS view</a>
@@ -100,68 +112,35 @@
 
   <section id="research" aria-labelledby="research-h">
     <h2 id="research-h">Research</h2>
-    <div class="grid">
-      <article class="card">
-        <p class="meta">AirLab, 2025 to present</p>
-        <h3>The SAFE Project</h3>
-        <p class="body">An evaluation framework for adaptive safety behavior in autonomous navigation.</p>
-        <p class="stack">Python, ROS</p>
-      </article>
-      <article class="card">
-        <p class="meta">AirLab Wildfire Project</p>
-        <h3>FIReVision</h3>
-        <p class="body">A photorealistic thermal infrared wildfire simulator for training and testing drones that watch fires.</p>
-        <p class="stack">Python, Unreal Engine 5, AirSim, FluidNinja</p>
-      </article>
-      <article class="card">
-        <p class="meta">AirLab Wildfire Project, 2023</p>
-        <h3>Informative Path Planning (IPP)</h3>
-        <p class="body">Wireframes for an interface to plan and monitor drone missions over a wildfire.</p>
-        <p class="stack">Interface design</p>
-      </article>
-      <article class="card">
-        <p class="meta">Human-robot interaction</p>
-        <h3>Accent, phrasing, and distance in robot speech recognition</h3>
-        <p class="body">How accent variability, phrase difficulty, and speaker distance affect speech recognition on a robot.</p>
-        <p class="stack">Python</p>
-      </article>
+    <div class="stack-list">
+<article class="card proj"><div class="text"><p class="meta">AirLab, 2025 to present</p><h3>The SAFE Project</h3><p class="body">An evaluation framework for adaptive safety behavior in autonomous navigation.</p><p class="stack">Python, ROS</p></div></article>
+<article class="card proj has-media"><video class="hero-media" controls preload="none" playsinline poster="/assets/firevision_demo-poster-twzKHLVD.jpg" aria-label="Demo video of FIReVision showing simulated forest scenes with thermal, depth, and object detection views."><source src="/assets/firevision_demo-vSAjMmEK.mp4" type="video/mp4"></video><div class="text"><p class="meta">AirLab Wildfire Project</p><h3>FIReVision</h3><p class="body">FIReVision is a photorealistic thermal infrared wildfire simulator, built on AirSim and Unreal Engine 5 as part of the AirLab Wildfire Project, which aims to give firefighters real-time situational awareness during wildfires.</p><p class="body">Drones are a natural fit for watching a fire, but the simulators available to train and test them were thin. Most were 2D, lacked realistic drone dynamics, had no camera-based perception, and left out the things that matter on a fireline, like crews and vehicles. FIReVision renders realistic RGB and thermal imagery with dynamic smoke, so navigation and detection get tested in degraded, hazardous conditions, and it labels its own data for object detection and depth estimation.</p><p class="body">I built the automated synthetic-data pipeline that generated more than 15,000 RGB, thermal, depth and segmentation images for training perception models, along with the Python tools for drone control, real-time object detection, data collection and pipeline validation. I also made the smoke, using FluidNinja in Unreal Engine, so perception could be tested under degraded visibility.</p><p class="body">I presented FIReVision as a poster at CMU&#39;s Meeting of the Minds Undergraduate Research Symposium in May 2024, and put together the technical demos used in stakeholder and grant presentations.</p><p class="stack">Python, Unreal Engine 5, AirSim, FluidNinja</p><div class="links-inline"><a href="/projects/firevision/Poster.pdf">Poster</a><a href="/projects/firevision/Presentation.pdf">Presentation</a><a href="/projects/firevision/3-Minute Talk.pdf">3-minute talk</a></div></div></article>
+<article class="card proj"><div class="text"><p class="meta">AirLab Wildfire Project, 2023</p><h3>Informative Path Planning (IPP)</h3><p class="body">I designed wireframes for an interface to plan and monitor drone missions over a wildfire.</p><p class="body">On the Mission Design screen, the user uploads a map of the fire area and sets the mission parameters. The Mission Execution screen shows an interactive map of the drones and fires beside a camera and parameter panel. Clicking a drone or a fire zooms the map to that area and narrows the panel to its details, including assets near the heat such as people and trucks. Parameters can also be edited while the mission runs.</p><p class="stack">Python</p><div class="links-inline"><a href="/projects/ipp/IPP GUI Wireframes.pdf">GUI wireframes</a></div></div></article>
+<article class="card proj"><div class="text"><p class="meta">Human-robot interaction</p><h3>Exploring Accent Variability, Phrase Difficulty, and Speaker Distance in Robot-Enabled Speech Recognition</h3><p class="body">This research investigates the performance of an open-source Audio Speech Recognition (ASR) model on a robot in various linguistic and social contexts, focusing on accents, phrase difficulty, and speaker distance.</p><p class="body">The study examines ASR applications in educational settings for hearing-impaired individuals, using the Google Speech Recognition model to present results on user challenges, translation accuracy, and listener comprehension. Findings suggest that on a larger scale, accuracy may <i>decrease</i> with accented English, increased phrase difficulty, and speaker distance.</p><p class="stack">Python</p><div class="links-inline"><a href="/projects/hri_project/HRI Final Report.pdf">Final report</a><a href="/projects/hri_project/HRI Final Project Presentation.pdf">Presentation</a></div></div></article>
     </div>
   </section>
 
   <section id="projects" aria-labelledby="projects-h">
     <h2 id="projects-h">Projects</h2>
-    <article class="card feature">
-      <video controls preload="none" playsinline poster="/projects/quadruped-sensing/demo-poster.jpg" aria-label="Demo video of the quadruped controller">
-        <source src="/projects/quadruped-sensing/demo.mp4" type="video/mp4">
-      </video>
-      <div class="text">
-        <p class="meta">Dec 2026, Sensors and Sensing</p>
-        <h3>Controlling a simulated quadruped with hand shadows, humming, and finger snaps</h3>
-        <p class="body">An ESP32 reads three push buttons and a photoresistor, and a USB microphone records the user's voice. Hand shadow depth sets walking speed, humming pitch steers, and a finger snap triggers an emergency stop for a Unitree Go2 in MuJoCo.</p>
-        <p class="meta">The video is a simulation playback: recorded humming and snap audio runs through the same sensing code, while the buttons and speed are scripted.</p>
-        <p class="stack">Python, MuJoCo, ESP32, Arduino</p>
-        <div class="links-inline">
-          <a href="/projects/quadruped-sensing/Paper.pdf">Paper</a>
-          <a href="https://github.com/kay-000/quadruped-sensing-controller">Code</a>
-        </div>
-      </div>
-    </article>
-    <div class="grid">
-      <article class="card">
-        <p class="meta">Wireless Innovation Hackathon for Accessibility, 2025</p>
-        <h3>Nightingale</h3>
-        <p class="body">A Raspberry Pi voice cleaner and transcriber for capturing speech accurately in noisy rooms.</p>
-      </article>
-      <article class="card">
-        <p class="meta">4th place, Hack-A-Startup at CMU, 2025</p>
-        <h3>INFERNOT</h3>
-        <p class="body">A climate resilience venture applying AI and robotics to protect homes from wildfires.</p>
-      </article>
-      <article class="card">
-        <p class="meta">SheInnovates Hackathon, 2024</p>
-        <h3>Project Vivian</h3>
-        <p class="body">A voice assistant for Caribbean English-based languages, which most speech-to-text systems fail on.</p>
-      </article>
+    <div class="stack-list">
+<article class="card proj has-media"><video class="hero-media" controls preload="none" playsinline poster="/assets/demo-poster-CTlaUSDG.jpg" aria-label="Simulation playback: the quadruped walks, turns from recorded humming, stops on a recorded finger snap, then stands and sits."><source src="/assets/demo-BKmwzGTU.mp4" type="video/mp4"></video><div class="text"><p class="meta">Dec 2026, Sensors and Sensing</p><h3>Controlling a Simulated Quadruped with Hand Shadows, Humming, and Finger Snaps</h3><p class="body">A physical controller for a simulated Unitree Go2 quadruped in MuJoCo. An ESP32 reads three push buttons and a photoresistor, and a USB microphone records the user&#39;s voice.</p><p class="body">Holding the green or red button walks the robot forward or backward, and the depth of a hand shadow over the photoresistor sets the walking speed. Humming above or below a comfortable note turns the robot right or left, using YIN pitch tracking. A finger snap triggers an emergency stop, and the yellow button makes the robot stand or sit.</p><p class="meta">The video is a simulation playback: recorded humming and snap audio runs through the same sensing code, while the buttons and speed are scripted.</p><p class="stack">Python, MuJoCo, ESP32, Arduino</p><div class="links-inline"><a href="/projects/quadruped-sensing/Paper.pdf">Paper</a><a href="https://github.com/kay-000/quadruped-sensing-controller">Code</a></div></div><div class="gallery"><img src="/assets/setup_photo-CqDzYakp.jpg" alt="The setup: an ESP32 with three push buttons and a photoresistor on a breadboard, a USB microphone, and the MuJoCo simulation on a laptop." loading="lazy"></div></article>
+<article class="card proj has-media"><video class="hero-media" controls preload="none" playsinline poster="/projects/studybearbot/studybear_site/client/videos/bearbot_showcase-poster.jpg" aria-label="Study Bearbot showcase video."><source src="/projects/studybearbot/studybear_site/client/videos/bearbot_showcase.mp4" type="video/mp4"></video><div class="text"><p class="meta">ECE 18-500 capstone</p><h3>Study Bearbot</h3><p class="body">Studying is a stressful endeavor. Whether it&#39;s for a final exam at university or for a weekly quiz in middle school, everyone needs a short break every now and then. For those who get stressed out easily and have shorter attention spans, what better way to take your mind off of learning briefly than a friend waiting to comfort you?</p><p class="body">This is why we created StudyBearBot, a robot that serves as an interactive desktop companion designed to alleviate stress while keeping users engaged in their study space. This study robot has reactive sensors, fidget device components, a soft squeezable exterior, the option for soothing music, and a built-in scent diffuser for light aromatherapy to calm the user&#39;s nerves without removing them from the studying headspace.</p><p class="stack">React, TypeScript</p><div class="links-inline"><a href="/projects/studybearbot/studybear_site/client/index.html">Live demo</a><a href="/projects/studybearbot/Final Report.pdf">Final report</a><a href="/projects/studybearbot/PublicDemo_StudyBearbot_S25.pdf">Poster</a><a href="https://github.com/kay-000/study-bear-bot">Code</a></div></div></article>
+    </div>
+  </section>
+
+  <section id="hackathons" aria-labelledby="hackathons-h">
+    <h2 id="hackathons-h">Hackathons</h2>
+    <div class="stack-list">
+<article class="card proj has-media"><img class="hero-media" src="/assets/img_5606-BfG0z3zB.jpg" alt="The five-person Infernot team in front of Swartz Center for Entrepreneurship banners." loading="lazy"><div class="text"><p class="meta">4th place, Hack-A-Startup at CMU, Oct 2025</p><h3>INFERNOT</h3><p class="body">INFERNOT is a climate resilience venture applying AI and robotics to protect homes and communities threatened by wildfires.</p><p class="body">The team formed at Carnegie Mellon&#39;s Hack-A-Startup in October 2025, an event run by the Swartz Center for Entrepreneurship that drew more than 250 students across over 30 teams. We were selected as one of the top 15 teams and finished in 4th place, then carried on for a further two weeks refining the prototype and speaking with wildfire experts.</p><p class="body">I joined as the robotics lead alongside Shreyas Chavan (MS Mechanical Engineering), John Sparks (MS AI Engineering) and Andrew Noble (MS Robotic Systems Development). My prior wildfire research at the AirLab fed directly into the work, having built FIReVision, a photorealistic thermal infrared simulator, and worked on inverse rendering for the same project.</p><div class="links-inline"><a href="/projects/infernot/INFERNOT_HackAStartup.pdf">Hack-A-Startup deck</a></div></div><div class="gallery"><video controls preload="none" playsinline poster="/assets/img_7312-poster-CqrmlilI.jpg" aria-label="The Infernot team presenting the opening slide of their pitch at the Swartz Center."><source src="/assets/img_7312-BNwp6r1e.mp4" type="video/mp4"></video><video controls preload="none" playsinline poster="/assets/img_7313-poster-BUoTz0Qq.jpg" aria-label="The team presenting the wildfire threat slide during the Infernot pitch."><source src="/assets/img_7313-C1z-Z9X6.mp4" type="video/mp4"></video></div></article>
+<article class="card proj has-media"><img class="hero-media" src="/assets/img_3540-BC9aVc87.jpg" alt="Kayla and four teammates in Wireless Innovation Hackathon shirts." loading="lazy"><div class="text"><p class="meta">Wireless Innovation Hackathon for Accessibility, Oct 2025</p><h3>Nightingale: Voice Cleaner and Transcriber</h3><p class="body">Nightingale is a voice cleaner and transcriber, built in a weekend at the Wireless Innovation Hackathon for Accessibility in October 2025. It was aimed at making speech easier to capture accurately in noisy rooms, where ordinary transcription tends to fall apart.</p><p class="body">The device runs on a Raspberry Pi with a microphone, speaker and a single record button. Pressing it captures ten seconds of audio, passes it through SoX to strip out background noise, then hands the cleaned track to Whisper for transcription and writes the result to a text file. Cleaning before transcribing rather than leaning on the model alone was the decision that made the difference.</p><p class="stack">Python, Whisper, SoX, Raspberry Pi</p></div><div class="gallery"><video controls preload="none" playsinline poster="/assets/img_3533-poster-iFgAV9ZT.jpg" aria-label="Teammates at the hackathon, followed by Nightingale running at the demo table."><source src="/assets/img_3533-DmfF-TQ-.mp4" type="video/mp4"></video><img src="/assets/img_3512-BGa68WmX.jpg" alt="The first Nightingale prototype on a breadboard with buttons, a microphone, and a speaker." loading="lazy"><img src="/assets/img_3522-AHppOEsf.jpg" alt="Terminal output from Nightingale recording, cleaning, and transcribing audio." loading="lazy"><img src="/assets/img_3523-DI98pmMI.jpg" alt="Kayla taking a selfie with the team at the demo table." loading="lazy"><img src="/assets/img_3515--1UXzqdX.jpg" alt="The team&amp;#39;s table with laptops and boxes of electronic parts." loading="lazy"><img src="/assets/img_3508-BoQ4QNlh.jpg" alt="Kayla taking a selfie with the team at a cafe." loading="lazy"></div></article>
+<article class="card proj"><div class="text"><p class="meta">SheInnovates Hackathon, Feb 2024</p><h3>Project Vivian: A Caribbean Voice Assistant</h3><p class="body">Vivian is a voice assistant for Caribbean English-based languages, built with Julie Lawler and Brandon Yasin at the SheInnovates Hackathon in February 2024. Most speech-to-text systems fail on Caribbean creoles, which leaves a lot of people shut out of voice technology.</p><p class="body">You speak to Vivian in creole. She transcribes it, translates it into standard English, works out a response, and answers out loud. I led the technical design of the speech pipeline, built on Whisper for transcription and ElevenLabs for her voice.</p><p class="body">The hardest part was data. There isn&#39;t enough recorded Caribbean speech to train a model properly, which showed how much more collection and fine-tuning underrepresented dialects still need.</p><p class="stack">Python, Whisper, ElevenLabs, Pygame</p><div class="links-inline"><a href="/projects/vivian/SheInnovates Presentation.pdf">SheInnovates presentation</a></div></div></article>
+    </div>
+  </section>
+
+  <section id="industry" aria-labelledby="industry-h">
+    <h2 id="industry-h">Industry</h2>
+    <div class="stack-list">
+<article class="card proj has-media"><img class="hero-media" src="/assets/20240610_170321583_ios-BKHvBVr4.jpg" alt="The 2024 MSK DigITs interns, including Kayla, in the office." loading="lazy"><div class="text"><p class="meta">Full-Stack Engineering Intern, Jun to Aug 2024</p><h3>Memorial Sloan Kettering Cancer Center</h3><p class="body">From June to August 2024, I served as a Full-Stack Engineering Intern at Memorial Sloan Kettering Cancer Center (MSKCC) in New York City, within the Digital Informatics &amp; Technology Solutions (DigITs) Department. This work supported MSK&#39;s mission of <i>ending cancer for life.</i></p><p class="body">I worked on the MyMSK self-scheduling application, a platform that enables patients to book appointments at Memorial Sloan Kettering. The application uses a React front end and a C#/.NET back end, and supports a large set of appointment workflows to ensure accurate scheduling and confirmation email generation. Throughout the summer, I received structured technical guidance to understand the system&#39;s architecture and workflows, building the foundation to independently develop and integrate new React components into the application.</p><p class="body">Through specialized LinkedIn Learning courses provided by MSKCC, I developed technical skills in SQL, React, C#, and .NET, with a focus on object-oriented programming, asynchronous programming, debugging, testing, and back-end web development.</p><p class="stack">React, TypeScript, C#, .NET, SQL</p><div class="links-inline"><a href="https://github.com/kay-000/msk-chatbot-app">Code</a></div></div><div class="gallery"><video controls preload="none" playsinline poster="/assets/thank-you-interns-digits-internship-2024-poster-BdybUeiL.jpg" aria-label="The DigITs team&amp;#39;s 2024 thank-you video for the interns."><source src="/assets/thank-you-interns-digits-internship-2024-CT-YYvwa.mp4" type="video/mp4"></video><img src="/assets/img_8733-lRkJMdfW.jpg" alt="Kayla and other interns building a structure out of pencils during a team-building exercise." loading="lazy"><img src="/assets/img_8885-D7d39NTj.jpg" alt="Kayla and other interns at an outdoor table by the water." loading="lazy"><img src="/assets/ffb9f1cf-88fe-45d8-aa60-1fcd5543592c-nN_XLWB5.jpg" alt="Interns clapping at an outdoor table during an outing." loading="lazy"><img src="/assets/image-1--BnDqOtL_.jpg" alt="Kayla and six others on a video call." loading="lazy"></div></article>
     </div>
   </section>
 
